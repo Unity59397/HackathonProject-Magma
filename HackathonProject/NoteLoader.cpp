@@ -17,7 +17,7 @@ static std::string readFile(const fs::path& path) {
     ss << file.rdbuf();
     return ss.str();
 }
-
+//Wtf am I even doing?
 Graph buildGraphFromFolder(const std::string& folder) {
     Graph graph;
 
